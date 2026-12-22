@@ -1,0 +1,4 @@
+numpy
+Pillow
+imageio-ffmpeg
+espeakng-loader==0.2.4
